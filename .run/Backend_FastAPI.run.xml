@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Backend: FastAPI Scouting Engine (18301)" type="PythonConfigurationType" factoryName="Python">
+    <option name="INTERPRETER_OPTIONS" value="" />
+    <option name="PARENT_ENVS" value="true" />
+    <option name="MODULE_MODE" value="true" />
+    <option name="SCRIPT_NAME" value="uvicorn" />
+    <option name="PARAMETERS" value="app.main:app --host 127.0.0.1 --port 18301 --reload" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/backend" />
+  </configuration>
+</component>

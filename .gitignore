@@ -1,0 +1,30 @@
+# Sky's The Limit 2026 hackathon data: licensed, must not be committed
+stl-hackathon-2026-grid-starter/
+meta/
+series.csv
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+
+# Secrets, API keys, onboarding credentials & promo codes (NEVER push to public GitHub)
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*api_key*
+SPEC_AND_DOCS.md
+00_onboarding_status.md
+
+# Python & Node build/cache artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+.DS_Store

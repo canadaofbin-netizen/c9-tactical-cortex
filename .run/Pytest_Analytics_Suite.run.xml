@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Tests: Pytest Category 1 Analytics Suite" type="tests" factoryName="py.test">
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/backend" />
+    <option name="_new_additionalArguments" value="&quot;-v&quot;" />
+    <option name="_new_target" value="&quot;$PROJECT_DIR$/backend/tests&quot;" />
+    <option name="_new_targetType" value="&quot;PATH&quot;" />
+  </configuration>
+</component>
